@@ -88,4 +88,4 @@ src/
 
 ## License
 
-MPL-2.0
+AGPL-V3.0 
