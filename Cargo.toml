@@ -1,0 +1,23 @@
+[package]
+name = "taho"
+version = "1.0.0"
+edition = "2021"
+license = "MPL-2.0"
+description = "Taho - From-scratch UEFI Boot Manager with glass UI"
+authors = ["Taho Team"]
+
+[[bin]]
+name = "taho"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
